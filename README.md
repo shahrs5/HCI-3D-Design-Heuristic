@@ -20,6 +20,11 @@ This repository has two web apps, both built for screen-reader and keyboard user
 3. It ends with three questions: *"Did the final model match what you asked for?"*, *"How did you decide?"* and *"Any other problem we didn't ask about?"*
 4. The researcher downloads the answers as CSV from **"For the researcher"** at the bottom of the page. Answers are stored in that browser; no accounts or server are needed.
 
+## Results and key findings
+
+Preliminary results (1 participant so far) and key findings: **[RESULTS.md](RESULTS.md)**.
+The detailed tables are generated from the Google Form responses by [`analysis/analyze.py`](analysis/analyze.py): see [`analysis/results.md`](analysis/results.md).
+
 ## The heuristics (20 statements, 5 categories)
 
 | Category | Asks whether… |
@@ -56,6 +61,8 @@ Details and known gaps (most importantly, **not yet tested with real screen read
 ## Repository layout
 
 ```
+RESULTS.md         results and key findings
+analysis/          script that turns Google Form responses into results tables
 evaluation-app/    voice-first rating questionnaire (Vite + React + TypeScript)
 3d-design-demo/    accessible conversational 3D design prototype (Vite + React + TypeScript + three.js)
 ```
